@@ -6,15 +6,28 @@ Explore a folder of Markdown notes as a map, a timeline or a searchable library.
 
 ## Downloads
 
+> [!IMPORTANT]
+> **Windows installer warning**
+>
+> The setup wizard is unsigned, so Windows can’t verify the publisher. Microsoft Defender SmartScreen may show **“Windows protected your PC”**, or you may see **“Unknown publisher”**. Some PCs block the installer.
+>
+> **To use BRAIN Map without installing it**, close the warning and [download the portable ZIP](https://github.com/DaneWeintraub/brain-map-for-open-brain/releases/download/v1.0.0/BrainMap-Portable-1.0.0.zip). Keep Windows security protections on.
+>
+> 1. Right-click the ZIP and choose **Extract All**.
+> 2. Open `index.html` in the extracted folder.
+> 3. Click **Open a folder** and select your Open Brain wiki or Markdown folder.
+
 | Choose version 1.0.0 | How it works |
 | --- | --- |
 | **[Windows setup wizard](https://github.com/DaneWeintraub/brain-map-for-open-brain/releases/download/v1.0.0/BrainMap-Setup-1.0.0.exe)** | Recommended for repeated use. Remembers your folder and saves a local copy of the notes for offline viewing. |
-| **[Portable ZIP](https://github.com/DaneWeintraub/brain-map-for-open-brain/releases/download/v1.0.0/BrainMap-Portable-1.0.0.zip)** | Extract the whole ZIP, open `index.html`, then click **Open a folder**. Your selection lasts for this tab. |
+| **[Portable ZIP](https://github.com/DaneWeintraub/brain-map-for-open-brain/releases/download/v1.0.0/BrainMap-Portable-1.0.0.zip)** | Runs in your browser without installation. Select your folder again after reloading the tab. |
 | [SHA-256 checksums](https://github.com/DaneWeintraub/brain-map-for-open-brain/releases/download/v1.0.0/SHA256SUMS.txt) | Compare the download with `Get-FileHash` in PowerShell. |
 
-Use a current desktop browser such as Firefox, Edge or Chrome. The wizard targets Windows 10 or 11 with .NET Framework 4.8 and a browser associated with HTML files. It runs under your Windows account without an administrator prompt. The executable is **unsigned**. If Windows or your organization blocks it, use the ZIP.
+Use a current desktop browser such as Firefox, Edge or Chrome. The wizard targets Windows 10 or 11 with .NET Framework 4.8 and a browser associated with HTML files. It runs under your Windows account without an administrator prompt.
 
 ## Connect your notes
+
+If you’re using the portable ZIP, skip the wizard. See step 2 for the location of your wiki folder.
 
 1. Run the wizard. Choose **Try the sample wiki** to explore 12 fictional notes, or **Use a local Markdown folder** to browse for your notes.
 2. For [Open Brain](https://github.com/NHClimber87/open-brain), select the folder named by `OPENBRAIN_WIKI_DIR`, usually `vault\wiki`. If the Windows environment already defines this variable or `OPENBRAIN_VAULT`, setup can suggest a path. If you use a configuration file, copy just the folder path. Keep credentials private.
