@@ -1,5 +1,7 @@
 # BRAIN Map — A Visual Dashboard for Open Brain
 
+## [Try the Live Demo](https://daneweintraub.github.io/brain-map-for-open-brain/)
+
 Explore a folder of Markdown notes as a map, a timeline or a searchable library. Follow a tag from one project to another, find the notes that cite a source, and read the original text alongside the graph.
 
 ## Downloads
