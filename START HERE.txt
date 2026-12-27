@@ -1,0 +1,28 @@
+BRAIN Map for Open Brain 1.0.0
+
+Portable edition
+Extract the entire ZIP into its own folder. Open index.html in Firefox, Edge
+or Chrome. Choose Open a folder to view a Markdown wiki. The browser may call
+the folder selection an upload. The local dashboard reads in this tab only.
+Reload to clear this temporary view. Select the folder again to refresh.
+
+Windows setup
+Use the wizard to select the folder specified by OPENBRAIN_WIKI_DIR, usually
+vault\wiki, or any local folder of Markdown files. The review screen gives a
+count. BRAIN Map.exe opens the wizard again to refresh or change the source.
+The app, folder.txt and the unencrypted snapshot in source.js are under
+%LOCALAPPDATA%\BrainMapForOpenBrain. Keep this folder private. Save the
+sample to replace the snapshot and clear the saved path.
+
+Create Desktop Shortcut.cmd adds an optional shortcut to index.html.
+It opens the last saved view in the default browser. Use the wizard shortcut
+to refresh from disk. If PowerShell scripts are restricted, open index.html
+directly. This optional shortcut stores an icon under
+%LOCALAPPDATA%\BrainMapShortcutIcons.
+
+Keep notes separate from the app. Close the dashboard and remove only its
+folder, any shortcuts you created and their optional icon copies to uninstall.
+Reset visual settings in the gear panel to restore the browser defaults.
+
+Instructions and updates
+https://github.com/DaneWeintraub/brain-map-for-open-brain

@@ -1,0 +1,11 @@
+/dist/
+*.tmp
+*.user
+*.suo
+*.pdb
+*.exe
+*.zip
+*.log
+.env
+folder.txt
+brain-map.install
